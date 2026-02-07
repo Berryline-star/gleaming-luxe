@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gleaming Luxe - Professional Cleaning & Detailing Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #FFFFFF;
+            color: #002244;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: #FFFFFF;
+            padding: 2rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #EAEAEA;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #002244;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, #FF6B4A 0%, #FF8A6B 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 12px rgba(255, 107, 74, 0.2);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .logo-text .brand-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #002244;
+        }
+
+        .logo-text .brand-tagline {
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: #FF6B4A;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #002244;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #FF6B4A;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 90px;
+            padding: 10rem 5% 8rem;
+            background: #FFFFFF;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 8rem;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-text {
+            max-width: 650px;
+        }
+
+        .hero-text h1 {
+            font-size: 5rem;
+            color: #002244;
+            margin-bottom: 2rem;
+            line-height: 1.1;
+            font-weight: 700;
+            letter-spacing: -2px;
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: #EAEAEA;
+            margin: 2rem 0;
+        }
+
+        .hero-text p {
+            font-size: 1.3rem;
+            color: #6B7280;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        .trust-indicators {
+            display: flex;
+            gap: 3rem;
+            margin-top: 3rem;
+            padding-top: 3rem;
+            border-top: 1px solid #EAEAEA;
+        }
+
+        .trust-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .trust-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #002244;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .trust-label {
+            font-size: 0.9rem;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .btn {
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #FF6B4A;
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(255, 107, 74, 0.25);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(255, 107, 74, 0.35);
+            background: #FF5536;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #002244;
+            border: 2px solid #002244;
+        }
+
+        .btn-secondary:hover {
+            background: #002244;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        .booking-form {
+            background: #FFFFFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 4px 24px rgba(0, 34, 68, 0.06);
+        }
+
+        .form-title {
+            font-size: 1.8rem;
+            color: #002244;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: #002244;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: #FFFFFF;
+            border: 1.5px solid #EAEAEA;
+            border-radius: 8px;
+            color: #002244;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #FF6B4A;
+            box-shadow: 0 0 0 3px rgba(255, 107, 74, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-group select {
+            cursor: pointer;
+        }
+
+        .form-group option {
+            background: #FFFFFF;
+            color: #002244;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: #FF6B4A;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 14px rgba(255, 107, 74, 0.25);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(255, 107, 74, 0.35);
+            background: #FF5536;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 8rem 5%;
+            background: #F9FAFB;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 3rem;
+            color: #002244;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #6B7280;
+            font-size: 1.2rem;
+            margin-bottom: 5rem;
+            font-weight: 400;
+        }
+
+        .services-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service-card {
+            background: #FFFFFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 16px;
+            padding: 3rem;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 34, 68, 0.08);
+            border-color: #FF6B4A;
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.8rem;
+            color: #002244;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .service-card ul {
+            list-style: none;
+            color: #6B7280;
+        }
+
+        .service-card li {
+            padding: 0.8rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+            font-size: 1.05rem;
+        }
+
+        .service-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #FF6B4A;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 8rem 5%;
+            background: #FFFFFF;
+        }
+
+        .pricing-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .price-category {
+            background: #FFFFFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 16px;
+            padding: 3rem;
+            transition: all 0.3s ease;
+        }
+
+        .price-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 34, 68, 0.08);
+            border-color: #FF6B4A;
+        }
+
+        .category-title {
+            font-size: 1.8rem;
+            color: #002244;
+            margin-bottom: 2rem;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.2rem 0;
+            border-bottom: 1px solid #EAEAEA;
+            align-items: center;
+        }
+
+        .price-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-name {
+            color: #6B7280;
+            font-size: 1.05rem;
+        }
+
+        .item-price {
+            color: #FF6B4A;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 8rem 5%;
+            background: #F9FAFB;
+        }
+
+        .testimonials-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .testimonial-card {
+            background: #FFFFFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 16px;
+            padding: 2.5rem;
+            position: relative;
+        }
+
+        .quote-icon {
+            font-size: 3rem;
+            color: #FF6B4A;
+            opacity: 0.2;
+            position: absolute;
+            top: 1.5rem;
+            right: 2rem;
+        }
+
+        .testimonial-text {
+            color: #6B7280;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #FF6B4A, #FF8A6B);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .author-info h4 {
+            color: #002244;
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            color: #6B7280;
+            font-size: 0.9rem;
+        }
+
+        .rating {
+            color: #FFD700;
+            font-size: 1rem;
+            margin-top: 0.3rem;
+        }
+
+        /* Process Section */
+        .process {
+            padding: 8rem 5%;
+            background: #FFFFFF;
+        }
+
+        .process-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #FF6B4A, #FF8A6B);
+            color: #FFFFFF;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 4px 15px rgba(255, 107, 74, 0.25);
+        }
+
+        .process-step h3 {
+            color: #002244;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .process-step p {
+            color: #6B7280;
+            line-height: 1.6;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 6rem 5%;
+            background: #002244;
+            color: #FFFFFF;
+        }
+
+        .features-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .feature-item {
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-item h3 {
+            color: #FFFFFF;
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+
+        .feature-item p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .features .section-title {
+            color: #FFFFFF;
+        }
+
+        .features .section-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 8rem 5%;
+            background: #FFFFFF;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #FF6B4A;
+        }
+
+        .faq-question {
+            padding: 1.8rem 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #FFFFFF;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #F9FAFB;
+        }
+
+        .faq-question h3 {
+            color: #002244;
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin: 0;
+            flex: 1;
+        }
+
+        .faq-icon {
+            color: #FF6B4A;
+            font-size: 1.5rem;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+            padding: 0 2rem;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 2rem 1.8rem;
+        }
+
+        .faq-answer p {
+            color: #6B7280;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 8rem 5%;
+            background: #F9FAFB;
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 16px;
+            padding: 4rem;
+            box-shadow: 0 4px 24px rgba(0, 34, 68, 0.06);
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item h3 {
+            color: #002244;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .contact-item p {
+            color: #6B7280;
+            font-size: 1.1rem;
+        }
+
+        .contact-item a {
+            color: #FF6B4A;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        .contact-item a:hover {
+            color: #FF5536;
+        }
+
+        /* Footer */
+        footer {
+            background: #002244;
+            padding: 2.5rem 5%;
+            text-align: center;
+        }
+
+        footer p {
+            color: #FFFFFF;
+            font-size: 0.95rem;
+        }
+
+        .location {
+            color: #FF6B4A;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 4rem;
+            }
+
+            .hero-text {
+                max-width: 100%;
+            }
+
+            .hero-text h1 {
+                font-size: 3.5rem;
+            }
+
+            .divider {
+                margin: 2rem auto;
+            }
+
+            .trust-indicators {
+                justify-content: center;
+                gap: 2rem;
+            }
+
+            .cta-buttons {
+                justify-content: center;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+            }
+
+            .services-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            header {
+                padding: 1.5rem 5%;
+            }
+
+            .logo {
+                font-size: 1.2rem;
+            }
+
+            .logo-icon {
+                width: 38px;
+                height: 38px;
+                font-size: 1.5rem;
+            }
+
+            .logo-text .brand-name {
+                font-size: 1.1rem;
+            }
+
+            .logo-text .brand-tagline {
+                font-size: 0.55rem;
+                letter-spacing: 2px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+
+            .hero {
+                padding: 6rem 5% 4rem;
+            }
+
+            .hero-text h1 {
+                font-size: 2.8rem;
+            }
+
+            .hero-text p {
+                font-size: 1.1rem;
+            }
+
+            .trust-indicators {
+                flex-direction: column;
+                gap: 1.5rem;
+                align-items: center;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .section-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .contact-container {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .booking-form {
+                padding: 2rem;
+            }
+
+            .form-title {
+                font-size: 1.5rem;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="logo-icon">✨</div>
+                <div class="logo-text">
+                    <span class="brand-name">GLEAMING LUXE</span>
+                    <span class="brand-tagline">PREMIUM CLEANING</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Premium Cleaning Excellence</h1>
+                <div class="divider"></div>
+                <p>Transform your space with professional cleaning services that deliver pristine results. We bring luxury and care to every detail.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Book Service</a>
+                    <a href="#services" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <div class="trust-number">500+</div>
+                        <div class="trust-label">Happy Clients</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-number">5★</div>
+                        <div class="trust-label">Rated Service</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-number">100%</div>
+                        <div class="trust-label">Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+            <div class="booking-form">
+                <h3 class="form-title">Book Your Service</h3>
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="07XX XXX XXX">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Select Service *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Choose a service...</option>
+                            <option value="deep-cleaning">Deep Cleaning</option>
+                            <option value="carpet-vacuum">Carpet & Vacuum</option>
+                            <option value="car-detailing">Car Detailing</option>
+                            <option value="mattress-cleaning">Mattress Cleaning</option>
+                            <option value="sofa-cleaning">Sofa Cleaning</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Additional Details</label>
+                        <textarea id="message" name="message" placeholder="Tell us more about your requirements..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Book Now</button>
+                </form>
+            </div>
+            <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #EAEAEA;">
+                <h4 style="color: #002244; margin-bottom: 10px;">Already booked? Pay Now</h4>
+                <div style="display: flex; gap: 10px;">
+                    <input 
+                        type="text" 
+                        id="paymentBookingId" 
+                        placeholder="Booking ID" 
+                        style="flex: 1; padding: 10px; border: 1px solid #EAEAEA; border-radius: 5px;"
+                    >
+                    <button 
+                        type="button" 
+                        onclick="initiatePayment()" 
+                        class="btn btn-primary"
+                        style="padding: 10px 20px;"
+                    >
+                        Pay with M-Pesa
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">The Gleaming Luxe difference</p>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🏆</div>
+                <h3>Premium Quality</h3>
+                <p>Professional-grade equipment and eco-friendly products for exceptional results</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast & Efficient</h3>
+                <p>Quick turnaround times without compromising on quality or attention to detail</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💼</div>
+                <h3>Trained Experts</h3>
+                <p>Experienced professionals who treat your space with care and respect</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🛡️</div>
+                <h3>Fully Insured</h3>
+                <p>Complete peace of mind with comprehensive insurance coverage</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Professional solutions for every cleaning need</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🏠</div>
+                <h3>Deep Cleaning</h3>
+                <ul>
+                    <li>Doors & Windows</li>
+                    <li>Cabinets & Countertops</li>
+                    <li>Sofa Cleaning</li>
+                    <li>Carpet Cleaning</li>
+                    <li>Vacuuming</li>
+                    <li>Mattress Cleaning</li>
+                    <li>Dining Chairs</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🚗</div>
+                <h3>Auto Detailing</h3>
+                <ul>
+                    <li>Interior Vacuuming</li>
+                    <li>Deep Interior Washing</li>
+                    <li>Exterior Detailing</li>
+                    <li>Headlight Restoration</li>
+                    <li>Buffing & Polishing</li>
+                    <li>Full Service for All Vehicle Types</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">✨</div>
+                <h3>Specialized Services</h3>
+                <ul>
+                    <li>Household & Office Deep Cleaning</li>
+                    <li>Carpet & Vacuum Services</li>
+                    <li>Complete Car Detailing</li>
+                    <li>Mattress Deep Cleaning</li>
+                    <li>Furniture Restoration</li>
+                    <li>Custom Cleaning Solutions</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <h2 class="section-title">Transparent Pricing</h2>
+        <p class="section-subtitle">Quality service at competitive rates</p>
+        <div class="pricing-grid">
+            <div class="price-category">
+                <h3 class="category-title">Deep Cleaning</h3>
+                <div class="price-item">
+                    <span class="item-name">1 Seater Sofa</span>
+                    <span class="item-price">450 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">2 Seaters Sofa</span>
+                    <span class="item-price">800 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">3 Seaters Sofa</span>
+                    <span class="item-price">1,100 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">L-Shape Sofa</span>
+                    <span class="item-price">1,800 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Dining Seats</span>
+                    <span class="item-price">150 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Single Mattress</span>
+                    <span class="item-price">800 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Double Mattress</span>
+                    <span class="item-price">1,100 KSH</span>
+                </div>
+            </div>
+
+            <div class="price-category">
+                <h3 class="category-title">Carpet & Vacuum</h3>
+                <div class="price-item">
+                    <span class="item-name">Carpet - Small</span>
+                    <span class="item-price">400 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Carpet - Medium</span>
+                    <span class="item-price">600 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Carpet - Large</span>
+                    <span class="item-price">900 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Living Room Vacuum</span>
+                    <span class="item-price">800 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">One Bedroom Vacuum</span>
+                    <span class="item-price">950 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Two Bedroom Vacuum</span>
+                    <span class="item-price">1,200 KSH</span>
+                </div>
+            </div>
+
+            <div class="price-category">
+                <h3 class="category-title">Car Detailing</h3>
+                <div class="price-item">
+                    <span class="item-name">Saloon / Small Car</span>
+                    <span class="item-price">2,800 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">SUV / Van</span>
+                    <span class="item-price">3,500 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Large SUV</span>
+                    <span class="item-price">5,000 KSH</span>
+                </div>
+                <div class="price-item">
+                    <span class="item-name">Buffing & Polishing</span>
+                    <span class="item-price">1,000 KSH</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Simple steps to a spotless space</p>
+        <div class="process-grid">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3>Book Online</h3>
+                <p>Choose your service and preferred date through our easy booking form</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3>Get Confirmed</h3>
+                <p>Receive instant confirmation with all details via WhatsApp</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3>We Clean</h3>
+                <p>Our expert team arrives on time and delivers exceptional results</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3>Enjoy</h3>
+                <p>Relax in your pristine, freshly cleaned space</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2 class="section-title">Client Testimonials</h2>
+        <p class="section-subtitle">What our clients say about us</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <p class="testimonial-text">"Absolutely outstanding service! My car looks brand new after their detailing work. The team was professional, punctual, and paid attention to every detail."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JM</div>
+                    <div class="author-info">
+                        <h4>John Mwangi</h4>
+                        <p>Car Owner, Eldoret</p>
+                        <div class="rating">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <p class="testimonial-text">"They transformed my office space completely. The deep cleaning was thorough and the results exceeded my expectations. Highly recommended!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">SK</div>
+                    <div class="author-info">
+                        <h4>Sarah Kimani</h4>
+                        <p>Business Owner</p>
+                        <div class="rating">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <p class="testimonial-text">"Professional, reliable, and affordable. My carpets and sofas have never looked better. I wouldn't trust anyone else with my home cleaning needs."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">DO</div>
+                    <div class="author-info">
+                        <h4>David Omondi</h4>
+                        <p>Homeowner</p>
+                        <div class="rating">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Everything you need to know</p>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What areas do you serve?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We proudly serve Eldoret and all surrounding areas. Contact us to confirm if we cover your specific location.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How long does a typical cleaning service take?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Service duration varies based on the type and scope of work. A standard sofa cleaning takes 1-2 hours, while car detailing can take 3-4 hours. We'll provide an estimated timeline when you book.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Are your cleaning products safe?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes! We use eco-friendly, non-toxic cleaning products that are safe for children, pets, and the environment while still delivering powerful cleaning results.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do I need to be present during the service?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>While it's not required, we recommend being available at the start and end of the service. For car detailing, we'll need your keys but you don't need to stay.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What payment methods do you accept?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We accept M-Pesa, cash, and bank transfers. Payment is due upon completion of service unless other arrangements are made.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What if I'm not satisfied with the results?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Customer satisfaction is our priority. If you're not completely satisfied, contact us within 24 hours and we'll make it right at no additional cost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">Ready to experience premium cleaning service</p>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:0745889771">0745889771</a></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p><a href="/cdn-cgi/l/email-protection#b4dbd0dbcddbc3d5cddad182f4d3d9d5ddd89ad7dbd9"><span class="__cf_email__" data-cfemail="28474c4751475f4951464d1e684f45494144064b4745">[email&#160;protected]</span></a></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>Eldoret, Kenya</p>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="tel:0745889771" class="btn btn-primary">Call Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Gleaming Luxe. All rights reserved.</p>
+        <p class="location">Serving Eldoret and Surrounding Areas</p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.boxShadow = '0 2px 20px rgba(0, 34, 68, 0.08)';
+            } else {
+                header.style.boxShadow = 'none';
+            }
+        });
+
+        // Set minimum date to today
+        const dateInput = document.getElementById('date');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+
+        // API Configuration
+const API_URL = 'http://localhost:5000/api';
+
+// Form submission handler
+document.getElementById('bookingForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const submitBtn = this.querySelector('.submit-btn');
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = '⏳ Submitting...';
+    submitBtn.disabled = true;
+    
+    const formData = {
+        name: document.getElementById('name').value,
+        phone: document.getElementById('phone').value,
+        email: document.getElementById('email').value,
+        service: document.getElementById('service').value,
+        date: document.getElementById('date').value,
+        message: document.getElementById('message').value
+    };
+    
+    try {
+        const response = await fetch(`${API_URL}/bookings`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(formData)
+        });
+        
+        const data = await response.json();
+        
+        if (data.success) {
+            alert(`✅ Booking Successful!
+
+Reference Number: ${data.booking.referenceNumber}
+Amount: KES ${data.booking.amount.toLocaleString()}
+
+We'll contact you shortly to confirm.`);
+            
+            const whatsappMessage = `*New Booking Request*%0A%0A*Reference:* ${data.booking.referenceNumber}%0A*Name:* ${formData.name}%0A*Phone:* ${formData.phone}%0A*Email:* ${formData.email}%0A*Service:* ${formData.service}%0A*Date:* ${formData.date}%0A*Amount:* KES ${data.booking.amount}%0A*Message:* ${formData.message}`;
+            
+            window.open(`https://wa.me/254745889771?text=${whatsappMessage}`, '_blank');
+            
+            this.reset();
+        } else {
+            alert('❌ Booking failed: ' + (data.message || 'Please try again'));
+        }
+    } catch (error) {
+        console.error('Error:', error);
+    } finally {
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+    }
+});
+
+            // Create WhatsApp message
+            const whatsappMessage = `*New Booking Request*%0A%0A*Name:* ${formData.name}%0A*Phone:* ${formData.phone}%0A*Email:* ${formData.email}%0A*Service:* ${formData.service}%0A*Preferred Date:* ${formData.date}%0A*Details:* ${formData.message}`;
+            
+            // Open WhatsApp with pre-filled message
+            window.open(`https://wa.me/254745889771?text=${whatsappMessage}`, '_blank');
+            
+            // Show success message
+            alert('Thank you! You will be redirected to WhatsApp to complete your booking.');
+            
+            // Reset form
+            this.reset();
+        
+
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const isActive = faqItem.classList.contains('active');
+                
+                // Close all FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+        // M-Pesa Payment Function
+async function initiatePayment() {
+    const bookingId = document.getElementById('paymentBookingId').value;
+    
+    if (!bookingId) {
+        alert('Please enter your Booking ID');
+        return;
+    }
+    
+    try {
+        const response = await fetch(`${API_URL}/payments/initiate`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                bookingId: bookingId,
+                phoneNumber: document.getElementById('phone').value || null
+            })
+        });
+        
+        const data = await response.json();
+        
+        if (data.success) {
+            alert(`✅ ${data.message}\n\nPayment ID: ${data.payment.id}\nAmount: KES ${data.payment.amount}\n\n${data.customerMessage}`);
+        } else {
+            alert('❌ Payment failed: ' + data.message);
+        }
+        
+    } catch (error) {
+        console.error('Payment error:', error);
+        alert('❌ Error initiating payment. Please try again.');
+    }
+}
+    </script>
+</body>
+</html>
